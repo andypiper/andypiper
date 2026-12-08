@@ -2,9 +2,9 @@
 <strong>I got more than 10 thumbs down.</strong>
 <br><br>
 
+* <a href="https://github.com/mastodon/mastodon/issues/38072#issuecomment-4032993368">21 👎</a>
 * <a href="https://github.com/mastodon/mastodon/pull/30091#issuecomment-2231106261">20 👎</a>
-* <a href="https://github.com/mastodon/mastodon/issues/38072#issuecomment-4032993368">20 👎</a>
-* <a href="https://github.com/mastodon/mastodon/issues/38072#issuecomment-4030893100">16 👎</a>
+* <a href="https://github.com/mastodon/mastodon/issues/38072#issuecomment-4030893100">17 👎</a>
 
 
 Created by <a href="https://github.com/my-badges/my-badges">My Badges</a>
