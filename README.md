@@ -44,7 +44,7 @@ I'm a maker at [Forge & Craft](https://forgeandcraft.co.uk), and I co-run the [H
 - 🌱 I’m spending time learning 🐍 [MicroPython](https://micropython.org), and 🌐 Fediverse (Social Web) APIs like [ActivityPub](https://w3c.github.io/activitypub/)
 - 📝 Most-used editors: VS Code (GUI), neovim (CLI)
 - 💻 First computer: [Acorn Electron](https://en.wikipedia.org/wiki/Acorn_Electron) (and, I still have an [Acorn Risc PC](https://en.wikipedia.org/wiki/Risc_PC) that I need to dig out from cobwebs sometime soon)
-- 💻 Current systems: [Framework 13](https://frame.work/laptop13) (Fedora), Chuwi Minibook X (Fedora), [StarLabs Starlite Mk V](https://starlabs.systems/pages/starlite) (Fedora), [MNT Pocket Reform](https://shop.mntre.com/products/mnt-pocket-reform) (Debian), MacBook Pro M1 Pro (macOS Tahoe), Homelab (Proxmox w/ Debian LXC, VM etc)
+- 💻 Current systems: [Framework 13](https://frame.work/laptop13) (Fedora), Chuwi Minibook X (Fedora), [StarLabs Starlite Mk V](https://starlabs.systems/pages/starlite) (Fedora), [MNT Pocket Reform](https://shop.mntre.com/products/mnt-pocket-reform) (Debian), MacBook Pro M1 Pro (macOS), Homelab (Proxmox w/ Debian LXC, VM etc)
 
 ---
 
