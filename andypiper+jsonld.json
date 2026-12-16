@@ -28,6 +28,8 @@
     "https://andypiper.medium.com/",
     "https://soundcloud.com/andypiper",
     "https://bandcamp.com/andypiper",
+    "https://listenbrainz.org/user/andypiper/",
+    "https://musicbrainz.org/user/andypiper",
     "https://pixelfed.social/@andypiper",
     "https://makertube.net/a/andypiper",
     "https://lemmy.world/u/andypiper",
@@ -56,6 +58,12 @@
       "sameAs": [
         "https://mastodon.matrix.org/@matrix"
       ]
+    },
+    {
+      "@type": "Organization",
+      "name": "Sapphire Stream",
+      "url": "https://sapphirestream.com/",
+      "description": "Associate Director"
     },
     {
       "@type": "Organization",
@@ -90,7 +98,9 @@
     "Python",
     "History"
   ],
-  "knowsLanguage": ["English"],
+  "knowsLanguage": [
+    "English"
+  ],
   "contactPoint": {
     "@type": "ContactPoint",
     "contactType": "personal",
@@ -113,9 +123,22 @@
       }
     },
     {
-      "@type": "Organization",
-      "name": "Open Source Hardware Association",
-      "url": "https://oshwa.org/"
+      "@type": "ProgramMembership",
+      "programName": "General Member",
+      "hostingOrganization": {
+        "@type": "Organization",
+        "name": "Open Source Hardware Association",
+        "url": "https://oshwa.org/"
+      }
+    },
+    {
+      "@type": "ProgramMembership",
+      "programName": "Member",
+      "hostingOrganization": {
+        "@type": "Organization",
+        "name": "The Society for Hopeful Technologists",
+        "url": "https://hopeful.technology/"
+      }
     },
     {
       "@type": "ProgramMembership",
@@ -163,6 +186,12 @@
         "https://mastodon.org.uk/@HackWimbledon"
       ],
       "description": "Community technology event; organiser"
+    },
+    {
+      "@type": "Organization",
+      "name": "The Society for Hopeful Technologists",
+      "url": "https://hopeful.technology/",
+      "description": "Community volunteer"
     }
   ],
   "award": [
