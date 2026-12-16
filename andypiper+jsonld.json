@@ -1,18 +1,23 @@
 {
   "@context": "https://schema.org",
   "@type": "Person",
+  "@id": "https://andypiper.me/#person",
   "name": "Andy Piper",
+  "givenName": "Andy",
+  "familyName": "Piper",
   "description": "Technologist, speaker, and pen plotter artist",
-  "jobTitle": "freelance technologist",
+  "jobTitle": [
+    "Senior Developer Relations Engineer",
+    "Freelance technologist",
+    "Pen plotter artist"
+  ],
   "image": "https://gravatar.com/avatar/d33e6fe38426aba6431cd4e9c3609a0c6ba480813a7e2d5987170bf015d5b8c7?size=512",
-  "url": "https://andypiper.co.uk",
+  "url": "https://andypiper.me/",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://andypiper.co.uk"
+    "@id": "https://andypiper.me/"
   },
   "sameAs": [
-    "https://andypiper.me",
-    "https://andypiper.org",
     "https://macaw.social/@andypiper",
     "https://github.com/andypiper",
     "https://www.linkedin.com/in/andypiperuk/",
@@ -44,26 +49,27 @@
     "https://archive.org/details/@andy_piper",
     "https://keyoxide.org/aspe:keyoxide.org:JQTSX3JMH2G6U6UAUH5VPUP4SE"
   ],
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": "Kingston upon Thames",
-    "addressRegion": "England",
-    "addressCountry": "GB"
-  },
   "worksFor": [
     {
-      "@type": "Organization",
-      "name": "The Matrix.org Foundation",
-      "url": "https://matrix.org",
-      "sameAs": [
-        "https://mastodon.matrix.org/@matrix"
-      ]
+      "@type": "OrganizationRole",
+      "roleName": "Senior Developer Relations Engineer",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "The Matrix.org Foundation",
+        "url": "https://matrix.org",
+        "sameAs": [
+          "https://mastodon.matrix.org/@matrix"
+        ]
+      }
     },
     {
-      "@type": "Organization",
-      "name": "Sapphire Stream",
-      "url": "https://sapphirestream.com/",
-      "description": "Associate Director"
+      "@type": "OrganizationRole",
+      "roleName": "Associate Director",
+      "worksFor": {
+        "@type": "Organization",
+        "name": "Sapphire Stream",
+        "url": "https://sapphirestream.com/"
+      }
     },
     {
       "@type": "Organization",
@@ -81,6 +87,12 @@
       ]
     }
   ],
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Kingston upon Thames",
+    "addressRegion": "England",
+    "addressCountry": "GB"
+  },
   "workLocation": {
     "@type": "Place",
     "name": "Remote"
@@ -99,7 +111,11 @@
     "History"
   ],
   "knowsLanguage": [
-    "English"
+    {
+      "@type": "Language",
+      "name": "English",
+      "alternateName": "en"
+    }
   ],
   "contactPoint": {
     "@type": "ContactPoint",
